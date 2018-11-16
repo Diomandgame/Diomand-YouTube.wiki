@@ -1,0 +1,5 @@
+Release date
+According to the in-game countdown, Season 6 is due to end on the 5 December, with Season 7 following shortly after. Either way, ‘a few weeks before Christmas’ is a good bet as Epic look to clean up during the holiday season, even as it faces stiff competition from Call of Duty: Black Ops 4 well-received battle royale mode Blackout. The season will then likely run through to February 2019. 
+
+Whats the theme?
+The current line of thinking, then, is that Season 7 will feature a wintery Christmas theme. Possibly covering the map, or part of the map, in thick snow. Christmas skins will surely abound, with millions of folk dressed as Santa flossing all over the world. While this all seems a fairly obvious assumption, further fuel to this line of thinking comes with the retail release of the Deep Freeze bundle. Epic are releasing the boxed product on 16 November, which features a snowsuit skin and other wintery goodies. While these in-game objects will be exclusive to the bundle, it could be a portent of skins to come.
